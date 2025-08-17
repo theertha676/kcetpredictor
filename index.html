@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KCET College Predictor</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>KCET College Predictor</h1>
+
+    <form id="predictorForm">
+      <label>KCET Rank:</label>
+      <input type="number" id="rank" required />
+
+      <label>Category:</label>
+      <select id="category" required>
+        <option value="GM">GM</option>
+        <option value="2A">2A</option>
+        <option value="2B">2B</option>
+        <option value="3A">3A</option>
+        <option value="3B">3B</option>
+        <option value="SC">SC</option>
+        <option value="ST">ST</option>
+      </select>
+
+      <label>Preferred Courses (optional):</label>
+      <input type="text" id="courses" placeholder="e.g. CSE, ECE" />
+
+      <button type="submit">Find Colleges</button>
+    </form>
+
+    <div id="results"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
